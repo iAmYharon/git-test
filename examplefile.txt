@@ -1,1 +1,2 @@
 Hello, this is a test file. Very new and fresh!
+This is a new, second line
